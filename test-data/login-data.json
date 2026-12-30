@@ -1,0 +1,9 @@
+{
+  "valid": [
+    { "id": "LOGIN-01", "credentialSource": "environment", "expected": "valid" }
+  ],
+  "invalid": [
+    { "id": "LOGIN-02", "emailPrefix": "unknown-user", "password": "InvalidTestPassword1!", "expected": "invalid" },
+    { "id": "LOGIN-03", "emailPrefix": "unregistered-user", "password": "InvalidTestPassword2!", "expected": "invalid" }
+  ]
+}
